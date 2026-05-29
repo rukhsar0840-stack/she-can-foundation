@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Can Foundation</title>
+
+  <!-- NGO Website Project -->
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: #fdf6f9;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background: linear-gradient(135deg, #ff4f81, #ff7aa2);
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:10px;
+      animation: fadeIn 2s ease;
+    }
+
+    header p{
+      font-size:1.2rem;
+    }
+
+    .about{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:center;
+      padding:50px 20px;
+      gap:30px;
+    }
+
+    .about img{
+      width:350px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .about-text{
+      max-width:500px;
+    }
+
+    .about-text h2{
+      color:#ff4f81;
+      margin-bottom:15px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 25px;
+      background:#ff4f81;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s ease;
+    }
+
+    .btn:hover{
+      background:#e63b6f;
+      transform:scale(1.05);
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:40px;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(-20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.2rem;
+      }
+
+      .about{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .about img{
+        width:90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <nav style="background:white; padding:15px 30px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 10px rgba(0,0,0,0.1); position:sticky; top:0; z-index:1000;">
+    <h2 style="color:#ff4f81;">She Can Foundation</h2>
+
+    <div>
+      <a href="#" style="margin:0 12px; text-decoration:none; color:#333; font-weight:bold;">Home</a>
+      <a href="#about" style="margin:0 12px; text-decoration:none; color:#333; font-weight:bold;">About</a>
+      <a href="#services" style="margin:0 12px; text-decoration:none; color:#333; font-weight:bold;">Services</a>
+      <a href="#contact" style="margin:0 12px; text-decoration:none; color:#333; font-weight:bold;">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>She Can Foundation</h1>
+    <p>Empowering Women Through Education & Opportunities</p>
+  </header>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop" alt="Women Empowerment">
+
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        She Can Foundation is a non-profit organization dedicated to empowering women and students through education, skill development, and community support.
+        Our mission is to inspire confidence, create opportunities, and help individuals build a brighter future.
+      </p>
+
+      <a href="#" class="btn" onclick="showPage()">Join Now</a>
+      <a href="#donate" class="btn" style="background:#222; margin-left:10px;">Donate Now</a>
+    </div>
+
+  </section>
+
+  <div id="secondPage" style="display:none;">
+
+  <!-- services -->
+  <section id="services" style="padding:60px 20px; text-align:center; background:white;">
+    <h2 style="color:#ff4f81; margin-bottom:35px; font-size:2.2rem;">Our Services 🌟</h2>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px;">
+      <div style="background:#fff0f5; width:260px; padding:25px; border-radius:20px;">
+        <h3>📘 Education Support</h3>
+        <p>Providing guidance, mentorship, and learning opportunities for students.</p>
+      </div>
+
+      <div style="background:#fff0f5; width:260px; padding:25px; border-radius:20px;">
+        <h3>💻 Skill Development</h3>
+        <p>Helping young minds build technical and professional skills for the future.</p>
+      </div>
+
+      <div style="background:#fff0f5; width:260px; padding:25px; border-radius:20px;">
+        <h3>🤝 Community Support</h3>
+        <p>Creating a positive and supportive environment for growth and empowerment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- team section -->
+  <section style="padding:60px 20px; text-align:center; background:#fdf6f9;">
+    <h2 style="color:#ff4f81; margin-bottom:35px; font-size:2.2rem;">Meet Our Team 👩‍💼</h2>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px;">
+      <div style="background:white; width:220px; padding:20px; border-radius:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140051.png" width="100">
+        <h3>Priya Sharma</h3>
+        <p>Founder</p>
+      </div>
+
+      <div style="background:white; width:220px; padding:20px; border-radius:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+        <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" width="100">
+        <h3>Anjali Verma</h3>
+        <p>Volunteer Lead</p>
+      </div>
+
+      <div style="background:white; width:220px; padding:20px; border-radius:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" width="100">
+        <h3>Riya Patel</h3>
+        <p>Program Coordinator</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- activities -->
+  <section style="padding:60px 20px; text-align:center; background:white;">
+    <h2 style="color:#ff4f81; margin-bottom:35px; font-size:2.2rem;">Our Activities 🎉</h2>
+
+    <p style="max-width:700px; margin:auto; font-size:1.1rem;">
+      We organize workshops, coding sessions, awareness campaigns, educational drives, and fun community events to inspire and empower students and women.
+    </p>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; margin-top:35px;">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" width="260" style="border-radius:15px;">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" width="260" style="border-radius:15px;">
+      <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?q=80&w=800&auto=format&fit=crop" width="260" style="border-radius:15px;">
+    </div>
+  </section>
+
+  <!-- donate section -->
+  <section id="donate" style="padding:60px 20px; text-align:center; background:#ff4f81; color:white;">
+    <h2 style="font-size:2.3rem; margin-bottom:20px;">Support Our Mission ❤️</h2>
+    <p style="max-width:700px; margin:auto; font-size:1.1rem;">
+      Your support helps us provide education, opportunities, and hope to many aspiring students and women.
+    </p>
+
+    <a href="#" class="btn" style="background:white; color:#ff4f81; margin-top:25px;">Donate Today</a>
+  </section>
+
+  <!-- extra cards -->
+  <section style="padding:50px 20px; text-align:center; background:#fff0f5;">
+    <h2 style="color:#ff4f81; margin-bottom:20px; font-size:2rem;">Why She Can Foundation? 💖</h2>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:25px;">
+      
+      <div style="background:white; width:280px; padding:20px; border-radius:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:0.3s ease;">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" width="120">
+        <h3 style="margin:15px 0; color:#ff4f81;">Confidence Boost 🚀</h3>
+        <p>Turning “I can’t do this” into “Wait… I actually can!” 😄</p>
+      </div>
+
+      <div style="background:white; width:280px; padding:20px; border-radius:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:0.3s ease;">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="120">
+        <h3 style="margin:15px 0; color:#ff4f81;">Learning Together 📚</h3>
+        <p>Growing, learning, and achieving dreams together — because success feels better when everyone rises together 💕</p>
+      </div>
+
+      <div style="background:white; width:280px; padding:20px; border-radius:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:0.3s ease;">
+        <img src="https://cdn-icons-png.flaticon.com/512/921/921347.png" width="120">
+        <h3 style="margin:15px 0; color:#ff4f81;">Dream Big ✨</h3>
+        <p>Helping students chase dreams bigger than their attendance percentage 😅</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- contact form -->
+  <section id="contact" style="padding:60px 20px; background:#fff0f5; text-align:center;">
+    <h2 style="color:#ff4f81; margin-bottom:25px; font-size:2.2rem;">Contact Us 📩</h2>
+
+    <form style="max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+      <input type="text" placeholder="Enter your name" style="padding:14px; border:none; border-radius:10px;">
+      <input type="email" placeholder="Enter your email" style="padding:14px; border:none; border-radius:10px;">
+      <textarea placeholder="Your message" rows="5" style="padding:14px; border:none; border-radius:10px;"></textarea>
+
+      <button type="submit" class="btn" style="border:none; cursor:pointer;">Send Message</button>
+    </form>
+
+    <div style="margin-top:30px; font-size:1.8rem;">
+      🌐 📷 💼 🐦
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 She Can Foundation | All Rights Reserved</p>
+  </footer>
+
+</div>
+
+<!-- JavaScript for showing extra sections when button is clicked -->
+<script>
+  // function for opening more content after clicking button
+  function showPage(){
+    document.getElementById('secondPage').style.display = 'block';
+    document.getElementById('secondPage').scrollIntoView({behavior:'smooth'});
+  }
+</script>
+
+</body>
+</html>
